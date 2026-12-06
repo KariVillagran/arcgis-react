@@ -1,3 +1,8 @@
+> **📦 GIS Prototype Archive (2018)**  
+> Historical geospatial web application prototype combining ArcGIS JS API and React. Archived for reference.
+
+---
+
 # Intrucciones challenge
 
 Para despegar la aplicación se requieren los siguientes programas instalados.
